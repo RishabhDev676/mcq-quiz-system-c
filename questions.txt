@@ -1,0 +1,134 @@
+Which of the following is not a C keyword?
+a) while
+b) switch
+c) repeat
+d) return
+c
+1
+Hint: Think about which word you cannot find in the C standard.
+
+Which of the following is a constant in C?
+a) 123
+b) 'A'
+c) "Hello"
+d) All of the above
+d
+1
+Hint: Constants can be numbers, characters, or strings.
+
+Which of the following is a valid identifier in C?
+a) 2value
+b) int
+c) total_sum
+d) sum#1
+c
+1
+Hint: Identifiers cannot start with digits or contain special symbols.
+
+Which special symbol is used to indicate the beginning and end of a block in C?
+a) ()
+b) {}
+c) []
+d) //
+b
+1
+Hint: Think of curly brackets used in functions.
+
+In C, logical expression (5 > 3 && 2 < 1) evaluates to?
+a) 0
+b) 1
+c) True
+d) False
+a
+1
+Hint: Remember C uses 0 for false and 1 for true.
+
+Which operator gives the remainder of integer division?
+a) /
+b) *
+c) %
+d) //
+c
+2
+Hint: It’s called the modulus operator.
+
+What is the default initial value of a local variable in C?
+a) 0
+b) 1
+c) Garbage value
+d) NULL
+c
+2
+Hint: Local variables are not automatically initialized.
+
+Which of the following correctly represents the syntax of the conditional (ternary) operator in C?
+a) if (condition) ? expr1 : expr2
+b) (condition) ? expr1 : expr2
+c) (expr1 ? condition : expr2)
+d) expr1 : expr2 ? condition
+b
+2
+Hint: It uses condition ? expr1 : expr2.
+
+Which statement about strings in C is correct?
+a) Strings are terminated with a special character '\0'
+b) Strings automatically store their length at index 0
+c) Strings cannot be stored in arrays
+d) Strings are a separate data type in C
+a
+2
+Hint: Strings in C are just character arrays ending with '\0'.
+
+Which format specifier is used to print the address of a variable in C?
+a) %d
+b) %x
+c) %p
+d) %a
+c
+2
+Hint: Address printing uses %p.
+
+Which of the following best describes the relationship between arrays and pointers in C?
+a) An array name acts like a constant pointer to its first element
+b) An array name is a variable that can be reassigned
+c) Arrays and pointers are completely unrelated
+d) Arrays are stored in reverse order of pointers
+a
+3
+Hint: Array name gives the base address.
+
+What does sizeof(arr) return for int arr[10] in C (assuming int = 4 bytes)?
+a) 10
+b) 4
+c) 40
+d) Depends on values stored in arr
+c
+3
+Hint: It multiplies number of elements by size of each element.
+
+Which loop checks the condition only after executing the loop body once?
+a) while
+b) do while
+c) for
+d) switch
+b
+3
+Hint: "do first, check later" loop.
+
+What is the output of the following code? int x = 5; printf("%d", x++);
+a) 5
+b) 6
+c) Undefined
+d) Compiler error
+a
+3
+Hint: Post-increment prints the value, then increments.
+
+What will happen if you access an array element outside its declared range?
+a) Compiler error
+b) Runtime error
+c) Program may access garbage values or crash
+d) It automatically resizes the array
+c
+3
+Hint: C does not check array bounds at runtime.
